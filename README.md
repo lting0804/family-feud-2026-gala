@@ -14,7 +14,7 @@ Open the local URL printed by the command. The current round and revealed answer
 
 ## Edit questions
 
-Edit [data/questions.json](data/questions.json). Keep exactly 15 rounds and six answers per round. Change each answer's `text` to update what appears on the board.
+Edit [data/questions.json](data/questions.json). Keep exactly 15 rounds with four to six answers each. Change an answer's `text` or `points` to update the board.
 
 ## Publish with GitHub Pages
 
@@ -23,4 +23,4 @@ Edit [data/questions.json](data/questions.json). Keep exactly 15 rounds and six 
 3. Under **Build and deployment**, choose **Deploy from a branch**, select the branch containing the game and the `/(root)` folder, then save.
 4. Open the Pages URL GitHub provides.
 
-Reveal answers by clicking a tile or using keys `1` through `6`. Space reveals the next answer; left and right arrows change rounds. **Present** enters a clean fullscreen board; press `F` or `Escape` to leave it. Revealed answers, round, and sound setting persist in the current browser; **New game** clears the board. Sound cues are generated in the browser and do not require audio files.
+Reveal answers by clicking a tile or using keys `1` through `6`. Space reveals the next answer; left and right arrows change rounds. Each question has an automatic 30-second ticker. **Present** opens a fresh fullscreen lobby without background music; **How to Play** shows the rules before **Start Game** begins Round 1. Teams and scoring are managed manually. Press `F` or `Escape` to leave fullscreen. Revealed answers, round, timer, and sound setting persist in the current browser; **New game** clears the board. Answer and timeout cues are generated in the browser and do not require audio files.

@@ -2,12 +2,10 @@
   {
     "question": "Name something you will always find at church.",
     "answers": [
-      { "text": "Coffee", "points": 35 },
-      { "text": "Bibles", "points": 25 },
-      { "text": "Chairs", "points": 18 },
-      { "text": "Musical instruments", "points": 12 },
-      { "text": "Food", "points": 7 },
-      { "text": "Offering baskets", "points": 3 }
+      { "text": "Bibles", "points": 35 },
+      { "text": "Chairs", "points": 25 },
+      { "text": "Coffee", "points": 18 },
+      { "text": "Musical instruments", "points": 12 }
     ]
   },
   {

@@ -9,11 +9,44 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="game.js" defer></script>
+    <link rel="stylesheet" href="styles.css?v=3" />
+    <script src="game.js?v=3" defer></script>
   </head>
-  <body>
-    <div class="app-shell">
+  <body class="game-started">
+    <section class="welcome-screen" id="welcome-screen" aria-labelledby="welcome-title" aria-hidden="true" hidden>
+      <div class="welcome-frame">
+        <div class="welcome-brand"><span class="brand-mark" aria-hidden="true">GF</span><span>2026 GALA PRESENTS</span></div>
+        <div class="welcome-copy">
+          <p class="welcome-kicker"><span></span> THE FAMILY SURVEY SHOWDOWN <span></span></p>
+          <h1 id="welcome-title"><span>GALA</span><strong>FEUD</strong></h1>
+          <p class="welcome-subtitle">FIFTEEN ROUNDS. FOUR TO SIX ANSWERS. LET'S PLAY.</p>
+        </div>
+        <button class="welcome-enter" id="welcome-enter" type="button"><span>HOW TO PLAY</span><b aria-hidden="true">→</b></button>
+        <div class="welcome-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </section>
+    <section class="instructions-screen" id="instructions-screen" aria-labelledby="instructions-title" aria-hidden="true" hidden>
+      <div class="instructions-frame">
+        <div class="welcome-brand"><span class="brand-mark" aria-hidden="true">GF</span><span>2026 GALA PRESENTS</span></div>
+        <div class="instructions-content">
+          <p class="welcome-kicker"><span></span> BEFORE WE BEGIN <span></span></p>
+          <h1 class="instructions-title" id="instructions-title">HOW TO PLAY</h1>
+          <ol class="rules-list">
+            <li><span>01</span><p>The host will announce the round and read the question aloud.</p></li>
+            <li><span>02</span><p>Teams have a maximum of 30 seconds to write their guesses for the answers down. The number of guesses = the number of answers on the board. 4 answers = 4 guesses
+            </p></li>
+            <li><span>03</span><p>Teams will take turns calling out their unique answers after the 30 seconds are up.</p></li>
+            <li><span>04</span><p>If there are still any answers remaining on the board, the host will reveal the rest. Teams are to track their own scores.</p></li>
+          </ol>
+        </div>
+        <div class="instructions-actions">
+          <button class="instructions-back" id="instructions-back" type="button">← BACK</button>
+          <button class="welcome-enter" id="instructions-start" type="button"><span>START GAME</span><b aria-hidden="true">→</b></button>
+        </div>
+        <div class="welcome-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </section>
+    <div class="app-shell" aria-hidden="false">
       <header class="topbar">
         <a class="brand" href="#top" aria-label="Gala Feud home">
           <span class="brand-mark" aria-hidden="true">GF</span>
@@ -47,6 +80,10 @@
               <div class="question-number" id="question-number">01</div>
               <h2 id="question-text">Loading question…</h2>
               <div class="round-state" id="round-state" aria-live="polite">READY</div>
+              <div class="question-timer" id="question-timer" role="timer" aria-label="30 seconds remaining">
+                <span class="timer-readout" id="timer-readout">00:30</span>
+                <span class="timer-track" aria-hidden="true"><span id="timer-progress"></span></span>
+              </div>
             </div>
             <div class="answer-board" id="answer-board" aria-label="Six answers"></div>
             <div class="presentation-controls">
