@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#102650" />
+    <meta name="description" content="A host-ready family survey game for the 2026 gala." />
+    <title>Gala Feud | Family Feud for the 2026 Gala</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="game.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="Gala Feud home">
+          <span class="brand-mark" aria-hidden="true">GF</span>
+          <span class="brand-copy"><strong>GALA FEUD</strong><small>THE 2026 FAMILY GAME</small></span>
+        </a>
+        <div class="topbar-actions">
+          <span class="save-status" id="save-status" aria-live="polite">Ready to play</span>
+          <button class="quiet-button" id="sound-toggle" type="button" aria-pressed="true">Sound on</button>
+          <button class="quiet-button" id="undo-button" type="button" disabled>Undo</button>
+          <button class="quiet-button" id="presentation-toggle" type="button" aria-pressed="false">Present</button>
+          <button class="quiet-button reset-button" id="reset-button" type="button">New game</button>
+        </div>
+      </header>
+
+      <main id="top">
+        <section class="game-heading" aria-labelledby="game-title">
+          <div class="heading-copy">
+            <p class="eyebrow"><span class="live-dot"></span> LIVE FROM THE GALA FLOOR</p>
+            <h1 id="game-title">Survey says<span>...</span></h1>
+            <p class="heading-note">Fifteen rounds. Four to six answers. Let’s play.</p>
+          </div>
+          <div class="round-picker">
+            <span class="round-label">ROUND</span>
+            <div class="round-selector" id="round-selector" role="group" aria-label="Choose a round"></div>
+          </div>
+        </section>
+
+        <section class="play-area" aria-label="Current question and answers">
+          <div class="board-column">
+            <div class="question-banner">
+              <div class="question-number" id="question-number">01</div>
+              <h2 id="question-text">Loading question…</h2>
+              <div class="round-state" id="round-state" aria-live="polite">READY</div>
+            </div>
+            <div class="answer-board" id="answer-board" aria-label="Six answers"></div>
+            <div class="presentation-controls">
+              <button class="primary-button presentation-reveal-all" id="presentation-reveal-all" type="button">Reveal all answers</button>
+            </div>
+          </div>
+
+          <aside class="host-console" aria-label="Host controls">
+            <div class="console-heading"><span class="console-light"></span><h2>HOST CONSOLE</h2></div>
+            <div class="turn-banner" id="turn-banner" aria-live="polite">ROUND IN PLAY</div>
+            <p class="host-message" id="host-message" aria-live="polite">Reveal answers as they’re called out.</p>
+            <div class="console-actions">
+              <button class="secondary-button" id="reveal-button" type="button">Reveal next answer</button>
+              <button class="secondary-button" id="reveal-all-button" type="button">Reveal all answers</button>
+              <button class="primary-button" id="advance-button" type="button">Next round <span aria-hidden="true">→</span></button>
+            </div>
+            <p class="keyboard-hint"><kbd>1–6</kbd> reveal · <kbd>←</kbd>/<kbd>→</kbd> rounds · <kbd>F</kbd> present</p>
+          </aside>
+        </section>
+        <footer class="footer-note"><span>15 ORIGINAL SURVEY QUESTIONS</span><span>MADE FOR THE 2026 GALA</span></footer>
+      </main>
+    </div>
+    <div class="announcement" id="announcement" role="status" aria-live="assertive"></div>
+  </body>
+</html>

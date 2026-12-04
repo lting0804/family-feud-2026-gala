@@ -1,0 +1,167 @@
+[
+  {
+    "question": "Name something you will always find at church.",
+    "answers": [
+      { "text": "Coffee", "points": 35 },
+      { "text": "Bibles", "points": 25 },
+      { "text": "Chairs", "points": 18 },
+      { "text": "Musical instruments", "points": 12 },
+      { "text": "Food", "points": 7 },
+      { "text": "Offering baskets", "points": 3 }
+    ]
+  },
+  {
+    "question": "Name a reason someone might arrive late to church.",
+    "answers": [
+      { "text": "Overslept", "points": 32 },
+      { "text": "Traffic", "points": 25 },
+      { "text": "Couldn't find parking", "points": 17 },
+      { "text": "Getting the kids ready", "points": 14 },
+      { "text": "Couldn't find something to wear", "points": 7 },
+      { "text": "Lost track of time", "points": 5 }
+    ]
+  },
+  {
+    "question": "Name something people bring to a church potluck.",
+    "answers": [
+      { "text": "Dessert", "points": 30 },
+      { "text": "Fried rice", "points": 24 },
+      { "text": "Drinks", "points": 18 },
+      { "text": "Noodles", "points": 12 },
+      { "text": "Salad", "points": 10 },
+      { "text": "Snacks", "points": 6 }
+    ]
+  },
+  {
+    "question": "Name something every church volunteer needs.",
+    "answers": [
+      { "text": "Patience", "points": 30 },
+      { "text": "Coffee", "points": 25 },
+      { "text": "A good attitude", "points": 18 },
+      { "text": "A servant's heart", "points": 14 },
+      { "text": "Good communication", "points": 8 },
+      { "text": "A sense of humour", "points": 5 }
+    ]
+  },
+  {
+    "question": "Name something a church volunteer dreads hearing.",
+    "answers": [
+      { "text": "Can you stay back?", "points": 30 },
+      { "text": "We need more volunteers", "points": 25 },
+      { "text": "Can you do another shift?", "points": 18 },
+      { "text": "Something went wrong", "points": 12 },
+      { "text": "Can you move the chairs?", "points": 9 },
+      { "text": "We have a last-minute change", "points": 6 }
+    ]
+  },
+  {
+    "question": "Name a church job that nobody wants to do.",
+    "answers": [
+      { "text": "Cleaning toilets", "points": 30 },
+      { "text": "Washing dishes", "points": 24 },
+      { "text": "Packing up chairs", "points": 18 },
+      { "text": "Taking out the rubbish", "points": 12 },
+      { "text": "Cleaning up after events", "points": 10 },
+      { "text": "Managing the cables", "points": 6 }
+    ]
+  },
+  {
+    "question": "Name a worship song that almost everyone at church would recognise.",
+    "answers": [
+      { "text": "Oceans", "points": 28 },
+      { "text": "Goodness of God", "points": 24 },
+      { "text": "What a Beautiful Name", "points": 19 },
+      { "text": "Way Maker", "points": 13 },
+      { "text": "10,000 Reasons", "points": 10 },
+      { "text": "How Great Is Our God", "points": 6 }
+    ]
+  },
+  {
+    "question": "Name a Christian worship artist or band.",
+    "answers": [
+      { "text": "Hillsong", "points": 30 },
+      { "text": "Elevation Worship", "points": 24 },
+      { "text": "Bethel Music", "points": 18 },
+      { "text": "Maverick City Music", "points": 12 },
+      { "text": "Planetshakers", "points": 10 },
+      { "text": "Chris Tomlin", "points": 6 }
+    ]
+  },
+  {
+    "question": "Name something that mysteriously disappears during church events.",
+    "answers": [
+      { "text": "Scissors", "points": 28 },
+      { "text": "Tape", "points": 24 },
+      { "text": "Microphones", "points": 18 },
+      { "text": "Pens", "points": 13 },
+      { "text": "Phone chargers", "points": 10 },
+      { "text": "Food", "points": 7 }
+    ]
+  },
+  {
+    "question": "Name something a pastor says that makes everyone nervous.",
+    "answers": [
+      { "text": "I have one more announcement", "points": 30 },
+      { "text": "Can I have a few volunteers?", "points": 24 },
+      { "text": "Let's have a quick meeting", "points": 18 },
+      { "text": "I feel led to share something", "points": 12 },
+      { "text": "We're changing things up", "points": 10 },
+      { "text": "Who wants to come up the front?", "points": 6 }
+    ]
+  },
+  {
+    "question": "Name something that commonly goes wrong during a church event.",
+    "answers": [
+      { "text": "Microphone stops working", "points": 30 },
+      { "text": "Food runs out", "points": 22 },
+      { "text": "Projector stops working", "points": 18 },
+      { "text": "Someone forgets their lines", "points": 13 },
+      { "text": "Music doesn't play", "points": 10 },
+      { "text": "Not enough chairs", "points": 7 }
+    ]
+  },
+  {
+    "question": "Name something people do during a worship song.",
+    "answers": [
+      { "text": "Close their eyes", "points": 28 },
+      { "text": "Raise their hands", "points": 25 },
+      { "text": "Sing along", "points": 22 },
+      { "text": "Read the lyrics", "points": 12 },
+      { "text": "Clap", "points": 8 },
+      { "text": "Look at the screen", "points": 5 }
+    ]
+  },
+  {
+    "question": "Name something you might hear in a church group chat.",
+    "answers": [
+      { "text": "God bless", "points": 25 },
+      { "text": "Who's bringing food?", "points": 22 },
+      { "text": "Reminder about Sunday", "points": 20 },
+      { "text": "Can someone cover my shift?", "points": 15 },
+      { "text": "Prayer requests", "points": 11 },
+      { "text": "Sorry, just saw this", "points": 7 }
+    ]
+  },
+  {
+    "question": "Name something people do when the pastor says the service is almost finished.",
+    "answers": [
+      { "text": "Look at their watch", "points": 28 },
+      { "text": "Start packing their belongings", "points": 24 },
+      { "text": "Relax in their seat", "points": 18 },
+      { "text": "Check their phone", "points": 13 },
+      { "text": "Start thinking about lunch", "points": 10 },
+      { "text": "Hope it's actually the last point", "points": 7 }
+    ]
+  },
+  {
+    "question": "Name something that makes volunteering at church worthwhile.",
+    "answers": [
+      { "text": "Serving God", "points": 30 },
+      { "text": "Building friendships", "points": 22 },
+      { "text": "Helping others", "points": 20 },
+      { "text": "Being part of a community", "points": 14 },
+      { "text": "Seeing people grow", "points": 9 },
+      { "text": "Free food", "points": 5 }
+    ]
+  }
+]
