@@ -82,36 +82,35 @@
     ]
   },
   {
-    "question": "Name something that mysteriously disappears during church events.",
+    "question": "Name someone in the Bible who had a name changed.",
     "answers": [
-      { "text": "Scissors", "points": 28 },
-      { "text": "Tape", "points": 24 },
-      { "text": "Microphones", "points": 18 },
-      { "text": "Pens", "points": 13 },
-      { "text": "Phone chargers", "points": 10 },
-      { "text": "Food", "points": 7 }
+      { "text": "Abram to Abraham", "points": 100 },
+      { "text": "Saul to Paul", "points": 75 },
+      { "text": "Jacob to Israel", "points": 50 },
+      { "text": "Sarai to Sarah", "points": 50 },
+      { "text": "Simon to Peter", "points": 25 }
     ]
   },
   {
     "question": "Name something a pastor says that makes everyone nervous.",
     "answers": [
-      { "text": "I have one more announcement", "points": 30 },
-      { "text": "Can I have a few volunteers?", "points": 24 },
-      { "text": "Let's have a quick meeting", "points": 18 },
-      { "text": "I feel led to share something", "points": 12 },
-      { "text": "We're changing things up", "points": 10 },
-      { "text": "Who wants to come up the front?", "points": 6 }
+      { "text": "I have one more announcement", "points": 100 },
+      { "text": "Can I have a few volunteers?", "points": 100 },
+      { "text": "Let's have a quick meeting", "points": 75 },
+      { "text": "I feel led to share something", "points": 75 },
+      { "text": "We're changing things up", "points": 50 },
+      { "text": "Who wants to come up the front?", "points": 25 }
     ]
   },
   {
     "question": "Name something that commonly goes wrong during a church event.",
     "answers": [
-      { "text": "Microphone stops working", "points": 30 },
-      { "text": "Food runs out", "points": 22 },
-      { "text": "Projector stops working", "points": 18 },
-      { "text": "Someone forgets their lines", "points": 13 },
-      { "text": "Music doesn't play", "points": 10 },
-      { "text": "Not enough chairs", "points": 7 }
+      { "text": "Microphone stops working", "points": 100 },
+      { "text": "Projector stops working", "points": 100 },
+      { "text": "Someone forgets their lines", "points": 75 },
+      { "text": "Music doesn't play", "points": 75 },
+      { "text": "Not enough chairs", "points": 50 },
+      { "text": "Food runs out", "points": 25 }
     ]
   },
   {
@@ -150,12 +149,12 @@
   {
     "question": "Name something that makes volunteering at church worthwhile.",
     "answers": [
-      { "text": "Serving God", "points": 30 },
-      { "text": "Building friendships", "points": 22 },
-      { "text": "Helping others", "points": 20 },
-      { "text": "Being part of a community", "points": 14 },
-      { "text": "Seeing people grow", "points": 9 },
-      { "text": "Free food", "points": 5 }
+      { "text": "Serving God", "points": 100 },
+      { "text": "Helping others", "points": 75 },
+      { "text": "Being part of a community", "points": 75 },
+      { "text": "Building godly friendships", "points": 75 },
+      { "text": "Seeing people grow", "points": 50 },
+      { "text": "Free food", "points": -25 }
     ]
-  }
+  }1
 ]
